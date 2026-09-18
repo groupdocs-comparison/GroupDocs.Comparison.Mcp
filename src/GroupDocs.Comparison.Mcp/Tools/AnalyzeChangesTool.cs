@@ -15,7 +15,7 @@ public static class AnalyzeChangesTool
         "Analyzes the differences between two documents and returns them as structured data, WITHOUT producing a marked-up result file. " +
         "Supports PDF, DOCX, XLSX, PPTX, ODT, RTF, TXT, HTML, and 30+ more document formats. " +
         "Call this tool whenever the user wants to know WHAT changed between two files — to summarize, explain, list, or reason about the differences — rather than to obtain the rendered comparison document. " +
-        "This is cheaper than `compare_documents` because it skips rendering and saving the result file; use `compare_documents` instead when the user needs that file to view, download, or share. " +
+        "This is cheaper than `compare` because it skips rendering and saving the result file; use `compare` instead when the user needs that file to view, download, or share. " +
         "Do NOT pre-check whether files exist — just pass the filenames the user provided. " +
         "The tool resolves files from storage and returns an error with available files if a name is not found. " +
         "The returned text starts with either `<N> change(s) detected` or `No changes detected`, followed by a `Changes:` section containing a JSON array describing each change (type, component, page, the specific changed fragment `changedText`, surrounding source/target text, table cell, style changes). " +

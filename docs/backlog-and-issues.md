@@ -4,7 +4,7 @@ Running list of ideas, planned work, and known limitations for the
 GroupDocs.Comparison MCP server. Grouped by topic. Terse on purpose — each line is
 a ticket, not an essay. `[ ]` = open, `[x]` = shipped (kept for context).
 
-**Current surface (26.9.0):** `compare`, `analyze_changes`, `get_document_info`.
+**Current surface (26.9.1):** `compare`, `analyze_changes`, `get_document_info`, `get_license_status`.
 
 ---
 
@@ -36,7 +36,7 @@ Nothing to do in this repo for S1–S3 beyond re-testing after the Core bump.
 
 ### MCP wrapper — this repo
 
-- [ ] **M3** `analyze_changes` description points at a tool that does not exist — **Low**.
+- [x] **M3** `analyze_changes` description points at a tool that does not exist — **Low**. *Shipped 26.9.1.*
       It says *"cheaper than `compare_documents`"* and *"use `compare_documents` instead"*; the
       real tool is `compare`. An agent following the advice calls a nonexistent tool.
       *Fix:* two string replacements. **P1** — 2-minute fix, prevents a guaranteed agent failure.
@@ -66,7 +66,7 @@ None found.
 
 ## Tools & functionality
 
-- [ ] **M3** description fix (see above). **P1**
+- [x] **M3** description fix (see above). *Shipped 26.9.1.*
 - [ ] `compare` — accept an array of targets for multi-document comparison; today it is source +
       one target. **P2**
 - [ ] Expose an output-name parameter so callers control the result path instead of relying on the

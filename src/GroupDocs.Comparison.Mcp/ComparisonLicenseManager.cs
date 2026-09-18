@@ -11,7 +11,7 @@ public class ComparisonLicenseManager : LicenseManager
 
     // Identifies the engine in get_license_status. Without this the tool would report the
     // server's own version, because this class lives in the server assembly.
-    protected override Type? EngineMarkerType => typeof(GroupDocs.Comparison.Comparer);
+    protected override Type? EngineMarkerType => typeof(GroupDocs.Comparison.License);
 
     protected override void SetLicenseFromPath(string licensePath)
     {
