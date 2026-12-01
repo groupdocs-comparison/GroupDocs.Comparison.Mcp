@@ -38,7 +38,7 @@ Pulls the latest stable release on every invocation. To pin to a specific
 version (recommended for shared configs and CI), append `@<version>`:
 
 ```bash
-dnx GroupDocs.Comparison.Mcp@26.9.1 --yes
+dnx GroupDocs.Comparison.Mcp@26.12.0 --yes
 ```
 
 **Or install as a global dotnet tool:**
@@ -182,7 +182,7 @@ docker run --rm -i \
 ```
 
 > To pin to a specific version, replace `"GroupDocs.Comparison.Mcp"` with
-> `"GroupDocs.Comparison.Mcp@26.9.1"` in `args`. Pinning is recommended for
+> `"GroupDocs.Comparison.Mcp@26.12.0"` in `args`. Pinning is recommended for
 > shared / committed configs to avoid surprise upgrades.
 
 ## Usage with VS Code / GitHub Copilot
@@ -216,7 +216,7 @@ Alternatively, add manually to `.vscode/mcp.json`:
 ```
 
 > Same pinning rule as above — swap `"GroupDocs.Comparison.Mcp"` for
-> `"GroupDocs.Comparison.Mcp@26.9.1"` to lock to a specific release.
+> `"GroupDocs.Comparison.Mcp@26.12.0"` to lock to a specific release.
 
 ## Usage with Docker Compose
 

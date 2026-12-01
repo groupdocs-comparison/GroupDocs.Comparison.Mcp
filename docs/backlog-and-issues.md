@@ -4,7 +4,7 @@ Running list of ideas, planned work, and known limitations for the
 GroupDocs.Comparison MCP server. Grouped by topic. Terse on purpose — each line is
 a ticket, not an essay. `[ ]` = open, `[x]` = shipped (kept for context).
 
-**Current surface (26.9.1):** `compare`, `analyze_changes`, `get_document_info`, `get_license_status`.
+**Current surface (26.12.0):** `compare`, `analyze_changes`, `get_document_info`, `get_license_status`.
 
 ---
 
