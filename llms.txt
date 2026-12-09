@@ -4,7 +4,7 @@ MCP server that exposes GroupDocs.Comparison for .NET — compare PDF, Word, Exc
 
 ## Install
 
-- With dnx (.NET 10 SDK, no install step): `dnx GroupDocs.Comparison.Mcp@26.12.0 --yes`
+- With dnx (.NET 10 SDK, no install step): `dnx GroupDocs.Comparison.Mcp@26.12.1 --yes`
 - As a global dotnet tool: `dotnet tool install -g GroupDocs.Comparison.Mcp` then run `groupdocs-comparison-mcp`
 - As a Docker container: `docker run --rm -i -v $(pwd)/documents:/data ghcr.io/groupdocs-comparison/comparison-net-mcp:latest`
 - Native prerequisite for native (dnx / global tool) runs on Linux and macOS: install libgdiplus — `sudo apt-get install -y libgdiplus libfontconfig1 ttf-mscorefonts-installer` on Linux, `brew install mono-libgdiplus` on macOS. Not needed on Windows (GDI+ built in) or in Docker (bundled in the image).
@@ -31,6 +31,8 @@ The MCP server is MIT; the underlying GroupDocs.Comparison engine requires a lic
 
 ## Key links
 
+- Product page: https://products.groupdocs.com/comparison/mcp/
+- Documentation: https://docs.groupdocs.com/comparison/mcp/ (Markdown: https://docs.groupdocs.com/comparison/mcp.md)
 - NuGet: https://www.nuget.org/packages/GroupDocs.Comparison.Mcp
 - Repository: https://github.com/groupdocs-comparison/GroupDocs.Comparison.Mcp
 - Docker: ghcr.io/groupdocs-comparison/comparison-net-mcp and docker.io/groupdocs/comparison-net-mcp

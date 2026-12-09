@@ -8,6 +8,8 @@
   "ghcrImage": "ghcr.io/groupdocs-comparison/comparison-net-mcp",
   "dockerHubImage": "groupdocs/comparison-net-mcp",
   "testsRepo": "groupdocs-comparison/GroupDocs.Comparison.Mcp.Tests",
+  "sourceUrl": "https://github.com/groupdocs-comparison/GroupDocs.Comparison.Mcp",
+  "defaultBranch": "master",
   "command": "dnx",
   "args": ["GroupDocs.Comparison.Mcp", "--yes"],
   "env": {

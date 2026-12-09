@@ -12,7 +12,7 @@
 
   <PropertyGroup Label="Package information">
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/groupdocs-comparison/GroupDocs.Comparison.Mcp</PackageProjectUrl>
+    <PackageProjectUrl>https://products.groupdocs.com/comparison/mcp/</PackageProjectUrl>
     <RepositoryUrl>https://github.com/groupdocs-comparison/GroupDocs.Comparison.Mcp</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <Authors>GroupDocs Contributors</Authors>
@@ -24,7 +24,7 @@
   </PropertyGroup>
 
   <PropertyGroup Label="Package Versions">
-    <GroupDocsComparisonMcp>26.12.0</GroupDocsComparisonMcp>
+    <GroupDocsComparisonMcp>26.12.1</GroupDocsComparisonMcp>
   </PropertyGroup>
 
   <PropertyGroup Label="External Dependency Versions">

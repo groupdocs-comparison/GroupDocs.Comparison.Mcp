@@ -31,7 +31,8 @@ LABEL org.opencontainers.image.title="GroupDocs.Comparison.Mcp" \
       org.opencontainers.image.description="MCP server exposing GroupDocs.Comparison for .NET as AI-callable tools (Compare, GetDocumentInfo) for Claude, Cursor, GitHub Copilot, and other MCP agents." \
       org.opencontainers.image.version="${VERSION}" \
       org.opencontainers.image.source="https://github.com/groupdocs-comparison/GroupDocs.Comparison.Mcp" \
-      org.opencontainers.image.url="https://www.nuget.org/packages/GroupDocs.Comparison.Mcp" \
+      org.opencontainers.image.url="https://products.groupdocs.com/comparison/mcp/" \
+      org.opencontainers.image.documentation="https://docs.groupdocs.com/comparison/mcp/" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.vendor="Aspose Pty Ltd"
 
